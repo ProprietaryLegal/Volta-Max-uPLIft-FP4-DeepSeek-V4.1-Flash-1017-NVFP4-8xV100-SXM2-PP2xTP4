@@ -25,7 +25,7 @@ speed bench and its rerun of 2026-11-11, the front-page introductions of the ben
 [![Hugging Face package: hot_iq, 556 GB](https://img.shields.io/badge/%F0%9F%A4%97%20package-hot__iq%20556%20GB-FFD21E?style=for-the-badge)](https://huggingface.co/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-hot_iq-8xV100-SXM2-PP2xTP4)
 [![status: work in progress](https://img.shields.io/badge/status-work%20in%20progress-D29922?style=for-the-badge)](../README.md#what-did-not-work-or-is-not-yet-good)
 
-[![proprietarylegal.ai](https://img.shields.io/badge/proprietarylegal.ai-website-0B3D91)](https://proprietarylegal.ai) [![PLI Labs](https://img.shields.io/badge/PLI%20Labs-research-1F6FEB)](https://proprietarylegal.ai/labs.html) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](../LICENSE) [![Hardware: 8x V100-SXM2-32GB](https://img.shields.io/badge/hardware-8x%20V100--SXM2--32GB-76B900)](../README.md#hardware) [![Earlier build: Volta sPLIt](https://img.shields.io/badge/earlier%20build-Volta%20sPLIt-555555)](https://github.com/ProprietaryLegal/Volta-sPLIt-DeepSeek-V4.1-Flash-1017-8xV100-SXM2-PP2xTP4) [![Hugging Face: hot_iq package](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-hot__iq%20package-FFD21E)](https://huggingface.co/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-hot_iq-8xV100-SXM2-PP2xTP4) [![Related build: Volta Full NVFP4](https://img.shields.io/badge/related%20build-Volta%20Full%20NVFP4-555555)](https://github.com/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100)
+[![proprietarylegal.ai](https://img.shields.io/badge/proprietarylegal.ai-website-0B3D91)](https://proprietarylegal.ai) [![PLI Labs](https://img.shields.io/badge/PLI%20Labs-research-1F6FEB)](https://proprietarylegal.ai/labs.html) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](../LICENSE) [![Hardware: 8x V100-SXM2-32GB](https://img.shields.io/badge/hardware-8x%20V100--SXM2--32GB-76B900)](../README.md#hardware) [![Earlier build: Volta sPLIt](https://img.shields.io/badge/earlier%20build-Volta%20sPLIt-555555)](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/tree/volta-split-1017) [![Hugging Face: hot_iq package](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-hot__iq%20package-FFD21E)](https://huggingface.co/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-hot_iq-8xV100-SXM2-PP2xTP4) [![Related build: Volta Full NVFP4](https://img.shields.io/badge/related%20build-Volta%20Full%20NVFP4-555555)](https://github.com/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100)
 
 [![Greedy continuations that stay identical to the NVFP4 reference: hot_iq, Volta sPLIt and the reference's own repeat](../quality/closeness-test/charts/survival.svg)](#how-close-to-nvfp4)
 
@@ -59,7 +59,7 @@ The promoted ("hot") routed experts run at the precision of DeepSeek's official 
 per weight), which the v100-skinny QPN kernel runs as W4A16. Two related builds serve the same model on the same
 cards ([Related builds](../README.md#related-builds)). [Volta Full NVFP4](https://github.com/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100) runs every routed expert at NVFP4
 precision, the less-used ones from host RAM over PCIe, and is slower. Our earlier build,
-[Volta sPLIt](https://github.com/ProprietaryLegal/Volta-sPLIt-DeepSeek-V4.1-Flash-1017-8xV100-SXM2-PP2xTP4), runs every routed
+[Volta sPLIt](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/tree/volta-split-1017), runs every routed
 expert from a compressed IQ2-class record and is faster. The three-tier mode was an earlier step on the way to this
 build, with part of the experts in host RAM. Its measurements are in the [history](history.md).
 
@@ -531,7 +531,7 @@ comparison run of 2026-11-10. Prompt by prompt against Volta sPLIt's published b
 
 The speed bench of the build of this release. MEASURED 2026-11-10: `hot_iq` on the mixed tally, one prompt slot,
 reserves 4.5 / 7.5 GiB, one request at a time, card clock ceiling 1,425 MHz, 169 requests, all completed. The
-prompts and the method are those of [Volta sPLIt's speed bench](https://github.com/ProprietaryLegal/Volta-sPLIt-DeepSeek-V4.1-Flash-1017-8xV100-SXM2-PP2xTP4#long-prompts-1k-to-256k), and the run checks
+prompts and the method are those of [Volta sPLIt's speed bench](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/tree/volta-split-1017#long-prompts-1k-to-256k), and the run checks
 each document's token count against Volta sPLIt's. Each prompt is a real document of its kind cut to exactly that
 many tokens: code = vLLM's Python source, structured = LegalBench items as JSON lines, legal = a public CC BY legal
 corpus, then LegalBench prompt texts, prose = War and Peace, chat = a chat-style instruction over Les Misérables.

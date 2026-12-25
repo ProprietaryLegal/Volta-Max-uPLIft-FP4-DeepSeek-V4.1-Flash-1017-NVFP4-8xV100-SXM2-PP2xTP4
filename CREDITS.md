@@ -2,7 +2,7 @@
 
 This build is PLI Labs' work: the exact NVFP4 to MXFP4 pack conversion and its checks, the native expert path, the
 two-tier and three-tier residency, the per-stage reserve, the harness scripts and the measurements. It runs on the
-engine of our earlier build, [Volta sPLIt](https://github.com/ProprietaryLegal/Volta-sPLIt-DeepSeek-V4.1-Flash-1017-8xV100-SXM2-PP2xTP4),
+engine of our earlier build, [Volta sPLIt](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/tree/volta-split-1017),
 and stands on the projects below. Each is credited where its code or ideas are used. If you build on this repository,
 please credit them too. If we have missed or misdescribed anyone's contribution, please open an issue and we will
 correct it. Pull request authors were checked on GitHub on 2026-11-09.
@@ -31,7 +31,7 @@ correct it. Pull request authors were checked on GitHub on 2026-11-09.
     [#1282](https://github.com/1CatAI/1Cat-vLLM/pull/1282), opt-in tensor-core Triton prefill routes, a candidate in
     our campaign (not used yet).
   - Every author Volta sPLIt credits for its patch series: see its
-    [CREDITS.md](https://github.com/ProprietaryLegal/Volta-sPLIt-DeepSeek-V4.1-Flash-1017-8xV100-SXM2-PP2xTP4/blob/main/CREDITS.md).
+    [CREDITS.md](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/blob/volta-split-1017/CREDITS.md).
   - [#1387](https://github.com/1CatAI/1Cat-vLLM/pull/1387) is ours (the grouped prefill GEMM for IQ routed experts); the
     warm tier's prompt-reading work builds on it.
 - **Dennis Vertzyas** ([dnv2003/v100-skinny](https://github.com/dnv2003/v100-skinny), MIT kernels and docs,

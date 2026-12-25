@@ -28,6 +28,6 @@ sources. Read the originals instead:
   bandwidth results.
 - [1CatAI/1Cat-vLLM](https://github.com/1CatAI/1Cat-vLLM): the SM70 kernels and pull requests (#742, #1277, #1282,
   #1387 and the others cited).
-- [Volta sPLIt](https://github.com/ProprietaryLegal/Volta-sPLIt-DeepSeek-V4.1-Flash-1017-8xV100-SXM2-PP2xTP4): the
+- [Volta sPLIt](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/tree/volta-split-1017): the
   production patches (the `v41k`, index and prefill kernels), the switch set and the harness.
 - NVIDIA's Volta architecture whitepaper and the CUDA PTX ISA, for the sm_70 instruction limits.
