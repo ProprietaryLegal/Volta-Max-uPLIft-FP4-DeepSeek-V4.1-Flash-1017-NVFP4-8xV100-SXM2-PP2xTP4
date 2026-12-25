@@ -5,7 +5,7 @@ the result of the first run with the rule for the rerun, written after that run 
 private file and this copy differ in names and paths (private host, agent, folder and receipt names became
 descriptions) and in two notices to the maintainer, left out. Nothing else changed. The second run never started,
 because a request was running on the server. The third run, under the rerun rule below, was accepted. Results: the
-[README](../../README.md#update-2026-11-13-the-prompt-cache-survives-a-changed-reply) and
+[README](../front-page-archive-2026-11-14.md#update-2026-11-13-the-prompt-cache-survives-a-changed-reply) and
 [docs/measurements.md](../measurements.md#one-log-line-per-request-window-px). The engine change is
 [engine/patches/v41_prefix_log.patch](../../engine/patches/v41_prefix_log.patch).
 

@@ -3,7 +3,7 @@
 Public copy of the rule written on 2026-11-12 before any data of the window existed. The private file and this copy
 differ in names and paths (private file and profile names became descriptions) and in the opening request, which is
 said here in one sentence: raise the stage-1 reserve by 32 MiB if possible, otherwise leave it. Nothing else changed.
-Results: the [README](../../README.md#update-2026-11-13-the-prompt-cache-survives-a-changed-reply) and
+Results: the [README](../front-page-archive-2026-11-14.md#update-2026-11-13-the-prompt-cache-survives-a-changed-reply) and
 [docs/measurements.md](../measurements.md#stage-1-reserve-32-mib-window-m32).
 
 Finding it answers: window 18's bench boot of the two-slot default sampled 32,000 MiB on the stage-1 cards against

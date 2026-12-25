@@ -4,7 +4,7 @@ Public copy of the rule fixed on 2026-11-12 before any window-18 data existed. T
 in names and paths (private host, agent and file names became descriptions, private script names became what the
 scripts do) and in one part left out: the private file's last section, how the host's private service control stops
 the served model before the window and restores it after. Nothing else changed. Results: the
-[README](../../README.md#speed-bench-2026-11-12-final-build) and
+[README](../front-page-archive-2026-11-14.md#speed-bench-2026-11-12-final-build) and
 [docs/measurements.md](../measurements.md#prompt-slots-and-the-final-bench-window-18).
 
 ## 1. What the window does and does not do

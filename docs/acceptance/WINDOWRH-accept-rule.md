@@ -5,7 +5,7 @@ the data it governs (Amendment 6 is about the finish step after the accepted run
 differ in names and paths (private host, agent, folder, script and receipt names became descriptions) and in one part
 left out: the conduct section's host operating steps (which other work is paused, where stop lines are written, who
 is told). Nothing else changed. Results: the
-[README](../../README.md#update-2026-11-13-the-prompt-cache-survives-a-changed-reply) and
+[README](../front-page-archive-2026-11-14.md#update-2026-11-13-the-prompt-cache-survives-a-changed-reply) and
 [docs/measurements.md](../measurements.md#snapshot-hit-window-rh). The engine change is
 [engine/patches/v41_snapshot_hit.patch](../../engine/patches/v41_snapshot_hit.patch).
 

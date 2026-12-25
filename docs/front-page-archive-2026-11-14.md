@@ -17,15 +17,15 @@ speed bench and its rerun of 2026-11-11, the front-page introductions of the ben
 
 [![same next token as the NVFP4 pack: 95.1 %, Volta sPLIt 92.2 %](https://img.shields.io/badge/same%20next%20token%20as%20NVFP4-95.1%20%25%20(Volta%20sPLIt%2092.2%20%25)-76B900?style=for-the-badge)](#how-close-to-nvfp4)
 [![decode routes at NVFP4 precision: about 78-85 % with two slots (predicted)](https://img.shields.io/badge/routes%20at%20NVFP4%20precision-78--85%20%25%20(2%20slots%2C%20predicted)-76B900?style=for-the-badge)](#serving-several-requests-at-once-window-18)
-[![three requests together on three slots: 176.2 tok/s, 1.48x one stream](https://img.shields.io/badge/3%20requests%20together%2C%203%20slots-176.2%20tok%2Fs%20(1.48x)-1F6FEB?style=for-the-badge)](../README.md#speed-tokens-per-second)
-[![legal-style short set, one request at a time on the two-slot default: 94.7 tok/s](https://img.shields.io/badge/legal--style%20short%20set%2C%20one%20at%20a%20time-94.7%20tok%2Fs-1F6FEB?style=for-the-badge)](../README.md#speed-tokens-per-second)
-[![general short set, one request at a time on the two-slot default: 117.7 tok/s](https://img.shields.io/badge/general%20short%20set%2C%20one%20at%20a%20time-117.7%20tok%2Fs-8250DF?style=for-the-badge)](../README.md#speed-tokens-per-second)
-[![speed bench, code 1K to 256K, one request at a time on the two-slot default: 143-175 tok/s](https://img.shields.io/badge/speed%20bench%2C%20code%201K%20to%20256K%2C%20one%20at%20a%20time-143--175%20tok%2Fs-0969DA?style=for-the-badge)](../README.md#speed-tokens-per-second)
+[![three requests together on three slots: 176.2 tok/s, 1.48x one stream](https://img.shields.io/badge/3%20requests%20together%2C%203%20slots-176.2%20tok%2Fs%20(1.48x)-1F6FEB?style=for-the-badge)](#tokens-per-second)
+[![legal-style short set, one request at a time on the two-slot default: 94.7 tok/s](https://img.shields.io/badge/legal--style%20short%20set%2C%20one%20at%20a%20time-94.7%20tok%2Fs-1F6FEB?style=for-the-badge)](#tokens-per-second)
+[![general short set, one request at a time on the two-slot default: 117.7 tok/s](https://img.shields.io/badge/general%20short%20set%2C%20one%20at%20a%20time-117.7%20tok%2Fs-8250DF?style=for-the-badge)](#tokens-per-second)
+[![speed bench, code 1K to 256K, one request at a time on the two-slot default: 143-175 tok/s](https://img.shields.io/badge/speed%20bench%2C%20code%201K%20to%20256K%2C%20one%20at%20a%20time-143--175%20tok%2Fs-0969DA?style=for-the-badge)](#tokens-per-second)
 [![a follow-up after a changed reply, 100K tokens: first token 0.69 s, was 31.0 s](https://img.shields.io/badge/follow--up%20after%20a%20changed%20reply%2C%20100K-0.69%20s%20(was%2031.0%20s)-0969DA?style=for-the-badge)](#update-2026-11-13-the-prompt-cache-survives-a-changed-reply)
 [![Hugging Face package: hot_iq, 556 GB](https://img.shields.io/badge/%F0%9F%A4%97%20package-hot__iq%20556%20GB-FFD21E?style=for-the-badge)](https://huggingface.co/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-hot_iq-8xV100-SXM2-PP2xTP4)
 [![status: work in progress](https://img.shields.io/badge/status-work%20in%20progress-D29922?style=for-the-badge)](../README.md#what-did-not-work-or-is-not-yet-good)
 
-[![proprietarylegal.ai](https://img.shields.io/badge/proprietarylegal.ai-website-0B3D91)](https://proprietarylegal.ai) [![PLI Labs](https://img.shields.io/badge/PLI%20Labs-research-1F6FEB)](https://proprietarylegal.ai/labs.html) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](../LICENSE) [![Hardware: 8x V100-SXM2-32GB](https://img.shields.io/badge/hardware-8x%20V100--SXM2--32GB-76B900)](../README.md#hardware) [![Earlier build: Volta sPLIt](https://img.shields.io/badge/earlier%20build-Volta%20sPLIt-555555)](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/tree/volta-split-1017) [![Hugging Face: hot_iq package](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-hot__iq%20package-FFD21E)](https://huggingface.co/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-hot_iq-8xV100-SXM2-PP2xTP4) [![Related build: Volta Full NVFP4](https://img.shields.io/badge/related%20build-Volta%20Full%20NVFP4-555555)](https://github.com/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100)
+[![proprietarylegal.ai](https://img.shields.io/badge/proprietarylegal.ai-website-0B3D91)](https://proprietarylegal.ai) [![PLI Labs](https://img.shields.io/badge/PLI%20Labs-research-1F6FEB)](https://proprietarylegal.ai/labs.html) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](../LICENSE) [![Hardware: 8x V100-SXM2-32GB](https://img.shields.io/badge/hardware-8x%20V100--SXM2--32GB-76B900)](../README.md#requirements) [![Earlier build: Volta sPLIt](https://img.shields.io/badge/earlier%20build-Volta%20sPLIt-555555)](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/tree/volta-split-1017) [![Hugging Face: hot_iq package](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-hot__iq%20package-FFD21E)](https://huggingface.co/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-hot_iq-8xV100-SXM2-PP2xTP4) [![Related build: Volta Full NVFP4](https://img.shields.io/badge/related%20build-Volta%20Full%20NVFP4-555555)](https://github.com/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100)
 
 [![Greedy continuations that stay identical to the NVFP4 reference: hot_iq, Volta sPLIt and the reference's own repeat](../quality/closeness-test/charts/survival.svg)](#how-close-to-nvfp4)
 
@@ -67,7 +67,7 @@ build, with part of the experts in host RAM. Its measurements are in the [histor
 every weight file this build serves, the tier map that says which experts are hot, and the serving profile. Its
 upload was complete on 2026-11-11, and its small-file update of 2026-11-12 ([package history](https://huggingface.co/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-hot_iq-8xV100-SXM2-PP2xTP4/commits/main))
 added the serving files of this build: one profile template and one tier map per option. Start it with
-[engine/configs/serve_hot_iq.sh](../engine/configs/serve_hot_iq.sh) as [Reproduce](../README.md#reproduce) describes.
+[engine/configs/serve_hot_iq.sh](../engine/configs/serve_hot_iq.sh) as [Reproduce](../RUNNING.md) describes.
 
 This repository is a public record of work in progress: the measurements, the code of the build as measured, what
 worked and what did not. The steps that led to this build, the three-tier mode and the first `hot_iq` profiles
@@ -121,7 +121,7 @@ measured on the eight cards under a rule fixed before its data, with public prom
   together 158.7 (1.33x), three together on the three-slot option 176.2
   (1.48x). Stage-1 memory high mark 31,956 MiB, 42 MiB under the build's 31,998 MiB line (memory PASS). Window 18 of
   2026-11-12, before these four changes, gave 123.2 and 97.3 tok/s, a first token 108.4 s after 256K, and 118.9,
-  159.0 and 192.3 tok/s for one, two and three requests ([speed bench](../README.md#speed-tokens-per-second)).
+  159.0 and 192.3 tok/s for one, two and three requests ([speed bench](#tokens-per-second)).
   The two benches ran at different power limits: window 18 of 2026-11-12 at 175 W and 1,522 MHz per card, the close-out bench at the default 300 W power limit and 1,530 MHz maximum clock (the power cap was not in force during this bench). With that difference, one request at a time, writing speed is unchanged within run-to-run spread: short sets 117.7 and 94.7 tok/s against 123.2 and 97.3 (26.36 and 25.98 ms per round against 25.10 and 24.92), while run 1 and run 2 of one request alone on the same slot profile differed by up to 9.7 % in time per round on 2026-11-12 and up to 7.7 % on 2026-11-13. Prompt reading measured faster: 2,876 to 3,132 tok/s at 256K against 2,329 to 2,430, and the first token after 256K came at 86.7 s against 108.4 s, but part of that is the power limit. On the close-out build with the 175 W cap back on, measured after the bench, the tool loop's first read of 216,255 tokens took 70.6 s, against 67.0 s in this bench at 300 W and 86.9 s in window 18 at 175 W. Decode on the close-out build at 175 W was not re-measured on the bench's sets.
 
 **A finding about token-exact tests.** At near-tied tokens (top-two logit gaps of 0.125 to 0.47 in the cases seen) a
@@ -299,7 +299,7 @@ the original model, so these figures say how close `hot_iq` is to the NVFP4 pack
 | Fact | Value | Evidence |
 |---|---|---|
 | Experts kept at NVFP4 precision (hot) | layers 0 to 19: 3,833 of 7,680. Layers 20 to 39: 2,254 of 7,680 | boot log tier lines on all four ranks of each stage of the exported package's boot (2026-11-11), tier digests 8e7829184090 and 5b09c0383a80 |
-| Hot experts equal NVIDIA's values | the NVFP4 to MXFP4 fold is exact: 44,696,862,720 values bit-equal, relative L2 error 0 | the fold check ([Volta Full NVFP4](https://github.com/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100#what-this-is)) |
+| Hot experts equal NVIDIA's values | the NVFP4 to MXFP4 fold is exact: 44,696,862,720 values bit-equal, relative L2 error 0 | the fold check ([Volta Full NVFP4](https://github.com/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100)) |
 | Decode routes that land on hot experts (the share of the work done at exactly NVFP4 precision) | general text 79.0%, legal-style 83.3%, source code loop 85.0%, US Code loop 84.3% | route counters while serving the texts the hot experts were chosen from (in-sample) |
 | Prompt reading, native (the first release and the `native-slots1` option) | every expert, hot or not, is computed from its full NVFP4 record | the engine's prompt-reading path |
 | Prompt reading, fast (the default since 2026-11-12) | hot experts from their NVFP4 records, compressed experts from their IQ2-class records | the engine's prompt-reading path |
@@ -531,7 +531,7 @@ comparison run of 2026-11-10. Prompt by prompt against Volta sPLIt's published b
 
 The speed bench of the build of this release. MEASURED 2026-11-10: `hot_iq` on the mixed tally, one prompt slot,
 reserves 4.5 / 7.5 GiB, one request at a time, card clock ceiling 1,425 MHz, 169 requests, all completed. The
-prompts and the method are those of [Volta sPLIt's speed bench](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/tree/volta-split-1017#long-prompts-1k-to-256k), and the run checks
+prompts and the method are those of [Volta sPLIt's speed bench](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/tree/volta-split-1017#long-context-and-cached-prompts), and the run checks
 each document's token count against Volta sPLIt's. Each prompt is a real document of its kind cut to exactly that
 many tokens: code = vLLM's Python source, structured = LegalBench items as JSON lines, legal = a public CC BY legal
 corpus, then LegalBench prompt texts, prose = War and Peace, chat = a chat-style instruction over Les Misérables.
@@ -731,7 +731,7 @@ not in this snapshot. Its receipts hold token ids and log-probabilities only.
 the first scoring of the 12-prompt set on 2026-11-10 was INCONCLUSIVE for every configuration then measured
 ([history](history.md#quality)).
 
-The hot experts are value-exact to DeepSeek's official MXFP4 experts ([the fold](https://github.com/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100#what-this-is)). NVIDIA's own
+The hot experts are value-exact to DeepSeek's official MXFP4 experts ([the fold](https://github.com/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100)). NVIDIA's own
 accuracy table for the pack, measured with vLLM on 4x GB300 (UPSTREAM), is within run noise of the MXFP4 source, for
 example GPQA-D 92.93 against 92.77 and AA-LCR 80.19 against 80.41. Those figures are NVIDIA's, on NVIDIA's serving
 stack, not this build.
@@ -740,12 +740,12 @@ stack, not this build.
 
 One row per measurement, newest first. Later results are added at the top with their date; the tables above are
 updated when a row changes them. Details: [docs/measurements.md](measurements.md). Rows of the all-NVFP4
-profile (two-tier) are Volta Full NVFP4's, in its [measurement log](https://github.com/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100#measurement-log). In rows before
+profile (two-tier) are Volta Full NVFP4's, in its [measurement log](https://github.com/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100). In rows before
 the mixed tally, "the accepted configuration" and "the accepted tiers" mean the three-tier profile.
 
 | Date | Build or profile | Test | Result | Basis |
 |---|---|---|---|---|
-| 2026-11-13 | `hot_iq`, close-out build: the speed bench on the two-slot default, then one to three prompt slots (repository) | window 18 tags b and c, run 2 declared, cards at the default 300 W power limit and 1,530 MHz maximum clock (the power cap was not in force during this bench) | bench, one request at a time: short sets 117.7 general and 94.7 legal-style tok/s, code 143 to 175 tok/s 1K to 256K, stage-1 high mark 31,956 MiB. Slots: one 119.0 tok/s, two together 158.7 (1.33x), three together 176.2 (1.48x). Quality not established | [bench](../README.md#speed-tokens-per-second) |
+| 2026-11-13 | `hot_iq`, close-out build: the speed bench on the two-slot default, then one to three prompt slots (repository) | window 18 tags b and c, run 2 declared, cards at the default 300 W power limit and 1,530 MHz maximum clock (the power cap was not in force during this bench) | bench, one request at a time: short sets 117.7 general and 94.7 legal-style tok/s, code 143 to 175 tok/s 1K to 256K, stage-1 high mark 31,956 MiB. Slots: one 119.0 tok/s, two together 158.7 (1.33x), three together 176.2 (1.48x). Quality not established | [bench](#tokens-per-second) |
 | 2026-11-13 | `hot_iq`, two-slot default: snapshot hit (`VLLM_V41_SNAPSHOT_HIT=1`) (repository) | window rh, rule fixed before the data, amended six times | ACCEPT: first token 0.690 s against 30.987 s at 100,340 tokens, same output as an ordinary hit at the same position (193 readings, 0 differences), peak 31,954 MiB. Installed | [details](measurements.md#snapshot-hit-window-rh) |
 | 2026-11-12 | `hot_iq`, two-slot default: one log line per request on the cache decision (`VLLM_V41_PREFIX_LOG=1`) (repository) | window px | ACCEPT on the third run. Installed | [details](measurements.md#one-log-line-per-request-window-px) |
 | 2026-11-12 | card order `0,4,1,5,2,7,3,8` | boots after the host reported two NUMA nodes | no speed claim. Peer transfers behind one host bridge hang, across two bridges they pass | [update](#update-2026-11-13-the-prompt-cache-survives-a-changed-reply) |

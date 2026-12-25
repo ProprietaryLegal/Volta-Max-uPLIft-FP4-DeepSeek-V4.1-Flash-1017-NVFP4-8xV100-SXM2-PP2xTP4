@@ -18,7 +18,7 @@ scoring rule, a constant or a script.
 5. **Key.** The key that hashes the token ids in the receipts is deleted after the final score is written and
    checked. The receipts are published. The scorer still checks them by the key's id.
 6. **Route share on the new contexts.** Not measured. The results use the in-sample shares (79 to 85 % of decode
-   routes, [README](../../README.md#how-close-to-nvfp4)) and say so.
+   routes, [README](../../docs/front-page-archive-2026-11-14.md#how-close-to-nvfp4)) and say so.
 7. **Earlier receipts.** Receipts from runs before this test that hold raw generated token ids stay local and are
    not published.
 

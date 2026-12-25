@@ -17,7 +17,7 @@ through 0059, built in its own venv (Python 3.12) with its compiled libraries (`
 the sparse prefill library).
 
 1. Build that engine as the
-   [Volta sPLIt Reproduce section](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/tree/volta-split-1017#reproduce)
+   [Volta sPLIt Reproduce section](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/blob/volta-split-1017/RUNNING.md#1-the-engine-and-its-patches)
    describes, with its production patches through 0059 (0058 and 0059 carry the two request-path switches).
 2. Apply this repository's five patches in the engine source root. Each patch header gives the sha256 of the base file
    and of the result.
