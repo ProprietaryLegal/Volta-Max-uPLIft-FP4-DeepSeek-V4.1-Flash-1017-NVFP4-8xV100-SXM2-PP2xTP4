@@ -1,5 +1,7 @@
 # Volta Max uPLIft: DeepSeek-V4.1-Flash-1017 on eight V100-SXM2 32 GB cards, as much of the routed work at NVIDIA's NVFP4 precision as fits, every routed expert on the cards (PP2 x TP4)
 
+> **Superseded.** This build of November 2026 is kept as a record and cannot be run from this repository alone; for eight V100 cards use its replacement, [Volta 8X AmPLIfy](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4).
+
 Built by **Nick Mermiges, Esq.**, founder of [PLI Labs](https://proprietarylegal.ai/labs.html) · [proprietarylegal.ai](https://proprietarylegal.ai)
 
 Weights: the experts served at NVFP4 precision are [nvidia/DeepSeek-V4.1-Flash-1017-NVFP4](https://huggingface.co/nvidia/DeepSeek-V4.1-Flash-1017-NVFP4)
