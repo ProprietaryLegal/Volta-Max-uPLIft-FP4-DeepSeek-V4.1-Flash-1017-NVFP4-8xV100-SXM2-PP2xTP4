@@ -61,7 +61,7 @@ What it does:
 - A launcher that refuses a template, tier map or kernel key that does not match the chosen option, and an engine that
   refuses a tier map whose digest differs or whose hot experts do not fit, naming the bytes it is short.
 
-## Fourth release (2026-11-13, commit `17f62d3`): what changed
+## Fourth release (2026-11-13, commit `021b1e8`): what changed
 
 Measured by windows m32, px and rh (2026-11-12 and 2026-11-13, each under a rule fixed before its data, public prompts
 only) and by the close-out bench (window 18 tags b and c, 2026-11-13, conditions E), against the bench of the third
@@ -139,7 +139,7 @@ No outside code is new in this release. The two engine patches (`v41_prefix_log.
 ours. The package's two-slot template and tier map carry the new reserve since its small-file update of 2026-11-13 (no
 weights).
 
-## Third release (2026-11-12, commit `83eb482`): what changed
+## Third release (2026-11-12, commit `46cfb8e`): what changed
 
 Measured by windows 12 to 18 on 2026-11-11 and 2026-11-12, each under a rule fixed before its data, public prompts
 only, all on the second release's tier budget and group-plan kernel. Window 18 ran the bench and the slot boots on the
@@ -215,7 +215,7 @@ update. New engine files: `nvfp4_8r_swiglu.py`, `nvfp4_8r_iq_tail.py`, `nvfp4_8r
 `nvfp4_8r_tally_mix.py` and `nvfp4_8r_qpn_rb.py`, all ours; the RB 4 library is built from our launcher appended to
 1Cat-vLLM's unchanged `sm70_skinny` QPN source.
 
-## Second release (2026-11-11, commit `3e431aa`): what changed
+## Second release (2026-11-11, commit `2f6e347`): what changed
 
 Measured on 2026-11-11 under conditions C, one request at a time, against the first release's measurements of
 2026-11-10 (conditions B). The speeds are one boot each at different clock ceilings. The repository changed; the package
@@ -251,7 +251,7 @@ day differ at once.
 
 All code of this release is ours.
 
-## First release (2026-11-10 and 2026-11-11, commits `c672630` and `6f61f96`): what it held
+## First release (2026-11-10 and 2026-11-11, commits `b6f94ad` and `528f59d`): what it held
 
 The `hot_iq` build on the mixed tally at one prompt slot, reserves 4.5 / 7.5 GiB, prompts read with the full NVFP4
 records staged from host RAM (`native_staged`), with its Hugging Face package (upload complete on 2026-11-11), its
@@ -288,9 +288,9 @@ Contributors: the NVFP4 pack is NVIDIA's; its experts run through Peuqui's
 [#1277](https://github.com/1CatAI/1Cat-vLLM/pull/1277); the compressed records are ISTA-DASLab's. The fold, the native
 path, the tier planner, the tier-map reader and the route counters are ours. Every source is in [CREDITS.md](CREDITS.md).
 
-## Before the first release: the public snapshot of 2026-11-10 (commit `99ec2bb`)
+## Before the first release: the public snapshot of 2026-11-10 (commit `4bfa83f`)
 
-The snapshot and its three result commits of the same day (`df8fe3b`, `d1a8326`, `79dc164`) published the work in
+The snapshot and its three result commits of the same day (`35ab566`, `2ccc062`, `e35a161`) published the work in
 progress: the exact pack conversion (NVIDIA's NVFP4 routed experts folded to MXFP4 packs per layer and tensor-parallel
 rank, 299,473,305,600 bytes, every value checked bit-equal), the native expert path (worst relative L2 4.78e-4 against
 an FP32 reference on one card), the two- and three-tier residency, the termination test for long thinking answers, and

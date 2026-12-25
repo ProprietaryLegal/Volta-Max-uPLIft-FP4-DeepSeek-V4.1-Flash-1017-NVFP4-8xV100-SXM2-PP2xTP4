@@ -179,7 +179,7 @@ reserve 7.5 GiB, chain), and so are the headline figures, until the package's sm
   the measurement log.
 - **The all-NVFP4 two-tier mode is its own repository,** [Volta Full NVFP4](https://github.com/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100):
   every routed expert at exactly NVIDIA's NVFP4 precision, the rest from host RAM over PCIe. It carries the engine as
-  released here at `79dc164` and the measurements of that mode. Its rows stay in
+  released here at `e35a161` and the measurements of that mode. Its rows stay in
   [docs/measurements.md](docs/measurements.md) as the dated record.
 - **Not changed.** No measurement and no engine file.
 
